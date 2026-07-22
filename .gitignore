@@ -1,0 +1,47 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Uploaded Excel / Processing Directories & Output Files
+uploads/
+excel/
+Initial_responses/
+User/
+partik-Requests/
+print_logs/
+response/
+output.xlsx
+Excel.xlsx
+*.xlsx
+*.csv
+
+# Test, Debug & Scratch Files
+test_*.py
+testing_*.py
+debug_*.py
+Adana_test_cases.txt
+4027A630E8A31D3618FF13F6BEE6D97A.txt
+h
+
+# Log files
+*.log
+app.log
+test_server.log
+
+# IDE & OS settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
